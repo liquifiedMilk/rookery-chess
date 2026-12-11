@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#1D1813"/>
+  <rect x="4" y="4" width="56" height="56" rx="9" stroke="#C47619" stroke-opacity="0.45" stroke-width="1.5"/>
+  <!-- Stylized Rook Turret + Perched Bird Silhouette -->
+  <path d="M21 50H43L41 44H23L21 50Z" fill="#F3ECE0"/>
+  <path d="M24 44L26 27H38L40 44H24Z" fill="#EFE8D8"/>
+  <path d="M22 27V21H26V24H30V21H34V24H38V21H42V27H22Z" fill="#F3ECE0"/>
+  <path d="M35 20C36.5 14 41 11 47 12C45 14.5 44.5 16.5 47 17.5C43.5 19.5 40 20 38 22L35 20Z" fill="#E59B38"/>
+  <circle cx="41.8" cy="14.5" r="1.1" fill="#1D1813"/>
+</svg>
